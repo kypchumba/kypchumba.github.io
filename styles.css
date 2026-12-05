@@ -891,7 +891,7 @@ body.modal-open .site-shell {
     align-items: center;
     width: fit-content;
     margin-inline: auto;
-    gap: 2rem;
+    gap: 3rem;
     padding: 0 0 1rem 0;
 }
 
