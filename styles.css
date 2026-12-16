@@ -924,13 +924,14 @@ body.modal-open .site-shell {
     padding: 2px 10px;
     color: var(--hoover);
     border-radius: 5px;
-    font-size: var(--text-base);
     white-space: nowrap;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
     transition: 0.2s ease;
     z-index: 10;
+    font-size: 0.72rem;
+    font-weight: 700;
 }
 
 .project-modal-link:hover::after,
